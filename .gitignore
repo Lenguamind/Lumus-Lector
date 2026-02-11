@@ -1,0 +1,11 @@
+# Secrets i entorns
+.env
+*.env
+api_key.txt
+
+# Python temporals
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
